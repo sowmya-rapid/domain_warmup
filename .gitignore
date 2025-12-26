@@ -1,0 +1,43 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --------------------
+# Virtual Environment
+# --------------------
+venv/
+.env
+
+# --------------------
+# SQLite Database
+# --------------------
+*.db
+
+# --------------------
+# Logs
+# --------------------
+*.log
+
+# --------------------
+# OS / Editor files
+# --------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --------------------
+# Pytest / coverage (if added later)
+# --------------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --------------------
+# Uvicorn / FastAPI
+# --------------------
+*.pid
