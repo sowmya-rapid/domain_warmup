@@ -49,6 +49,7 @@ def start_warmup(request: WarmupStartRequest):
     return {
         "message": f"Warm-up started for {state.current_domain}"
     }
+    
 
 @router.get("/warmup/status")
 def warmup_status():
